@@ -109,7 +109,7 @@ native_deps:
     </script>
 
     <link rel="icon" href="_/theme/favicon.ico">
-package_name: anii_r2_new_v01
+package_name: anii_r2_new_v03_beta
 renamed: true
 runtime_options:
   client_version: '3'
